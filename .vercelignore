@@ -1,0 +1,12 @@
+node_modules/
+src/
+.babelrc
+.eslintrc.js
+.postcssrc.js
+/dist/ssr
+/dist/electron
+/dist/cordova
+*.log
+.env
+.env.*
+!.env.example
