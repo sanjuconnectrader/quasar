@@ -6,12 +6,12 @@
   "author": "sanjuconnectrader <sanjith@connectrader.io>",
   "type": "module",
   "private": true,
-  "scripts": {
-    "dev": "quasar dev",
-    "build": "quasar build -m spa",
-    "postinstall": "quasar prepare",
-    "vercel-build": "quasar build -m spa"
-  },
+"scripts": {
+  "dev": "quasar dev",
+  "build": "quasar prepare && quasar build -m spa",
+  "postinstall": "quasar prepare",
+  "vercel-build": "quasar prepare && quasar build -m spa"
+},
   "dependencies": {
     "pinia": "^3.0.1",
     "@quasar/extras": "^1.16.4",
