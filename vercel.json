@@ -1,18 +1,11 @@
 {
   "version": 2,
-  "name": "quasar-crud-app",
-  "builds": [
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist/spa",
+  "rewrites": [
     {
-      "src": "dist/spa/**/*",
-      "use": "@vercel/static"
+      "source": "/(.*)",
+      "destination": "/index.html"
     }
-  ],
-  "routes": [
-    {
-      "src": "/(.*)",
-      "dest": "/dist/spa/$1"
-    }
-  ],
-  "buildCommand": "quasar build",
-  "outputDirectory": "dist/spa"
+  ]
 }
